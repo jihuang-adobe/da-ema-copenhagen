@@ -1,0 +1,59 @@
+{
+  "url": "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products.html",
+  "timestamp": "2026-04-29T18:10:02.709Z",
+  "paths": {
+    "documentPath": "/copenhagen-products",
+    "htmlFilePath": "/copenhagen-products.plain.html",
+    "mdFilePath": "/copenhagen-products.md",
+    "dirPath": "",
+    "filename": "copenhagen-products"
+  },
+  "screenshot": "import-work/screenshot.png",
+  "html": {
+    "filePath": "import-work/cleaned.html",
+    "size": 148471
+  },
+  "metadata": {
+    "title": "Copenhagen® | Products",
+    "description": "100% American-grown tobacco with a bold, timeless flavor.",
+    "pinterest": "nopin",
+    "format-detection": "telephone=yes",
+    "viewport": "width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+    "analytics:primary-section": "product-details",
+    "analytics:brand": "copenhagen",
+    "apple-mobile-web-app-title": "MHQ",
+    "analytics:secondary-section": "product-landing-ad"
+  },
+  "images": {
+    "count": 19,
+    "mapping": {
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/Ssn05GEdI19J1727710386086.png": "./images/9586a856419eedc6bfc260a89e85bd80.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_wintergreen-pouches_MP215.png": "./images/b0bdeb14ff3bd58cfabea780f8002d8d.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/d-cope-2024-q4-web-our-products-cope-black-can-rv083.png": "./images/9bbd15999ff9aa8b8802a9afd87966a8.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_packs-wintergreen_MP215.jpg": "./images/4cef92ddf284631d59884e09aa788aeb.jpg",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_extra-long-cut_MP215.jpg": "./images/42385db6041ada975d825176ccda813f.jpg",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_southern-blend_MP215.jpg": "./images/09fbd744f3290e5736da02e4642f119d.jpg",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_wintergreen_MP215.png": "./images/e403b315c59d2429ff699b6ee9a65922.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_straight_MP215.png": "./images/4f47ddc74a077a9ddd61cc9f8fe02cd6.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_pouches_MP215.png": "./images/d718c2c33535a7e7358d5686d8f1fd51.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_mint_MP215.png": "./images/cab6e40d00b8a472135e647634c51caf.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_snuff_MP215.png": "./images/43ac645fe047278fb0ecc3401ad0485f.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_long-cut_MP215.png": "./images/c5fd9ad4ecce782a9e73deffa8cab4dd.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/2024_Cope_RG470_B1241-028693-00_ReservePackagingUpdate_Web_Detail_Page_Can_Image_Reserve_LC_Desktop_Mobile.png": "./images/e7af9c0345179e1c6e7558df9449f904.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/md_COP_products_can-image_mint-pouches_MP215.png": "./images/6fbca01af6d9792df46531a860e38a24.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/dm-cop-products-can-image-wg-fine-cut-qf908a.png": "./images/332a2ff3e6359d03a9a183d31522e220.png",
+      "https://cdn.yellowmessenger.com/Ssn05GEdI19J1727710386086.png": "./images/39912ffd9810d82998ed1977b114efc4.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/dm-copenhagen-spitfree-blue-mint-tin-product-page-RE220.png": "./images/2dd65e186f94303482619d4d47ac5d01.png",
+      "https://c9df-108-6-175-67.ngrok-free.app/Copenhagen_Products_files/dm-copenhagen-spitfree-green-mint-tin-product-page-RE240.png": "./images/1b9ad32556518aa9f2d6f8dd3eca07fd.png",
+      "https://dpm.demdex.net/ibs:dpid=411&dpuuid=afJJcAAAAER0zQN2": "./images/fc8651ed65f7c9517bb804fc36b8564a.png"
+    },
+    "stats": {
+      "total": 26,
+      "converted": 1,
+      "skipped": 18,
+      "failed": 6,
+      "tooLarge": 0,
+      "limitReached": 0
+    }
+  }
+}

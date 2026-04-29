@@ -12,12 +12,14 @@
 
 :root {
   /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  --background-color: #1a1a1a;
+  --light-color: #2a2a2a;
+  --dark-color: #111;
+  --text-color: #fff;
+  --link-color: #c5a661;
+  --link-hover-color: #dfc080;
+  --accent-color: #c5a661;
+  --warning-color: #c00;
 
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;
@@ -118,9 +120,15 @@ h6 {
   font-weight: 600;
   line-height: 1.25;
   scroll-margin: 40px;
+  color: var(--text-color);
 }
 
-h1 { font-size: var(--heading-font-size-xxl); }
+h1 {
+  font-size: var(--heading-font-size-xxl);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
 h2 { font-size: var(--heading-font-size-xl); }
 h3 { font-size: var(--heading-font-size-l); }
 h4 { font-size: var(--heading-font-size-m); }
@@ -170,7 +178,7 @@ a:any-link {
 
 a:hover {
   color: var(--link-hover-color);
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 /* buttons */
@@ -261,4 +269,18 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+main .section.warning {
+  background-color: var(--warning-color);
+  border: none;
+  padding: 20px 32px;
+  margin: 0;
+  text-align: center;
+}
+
+main .section.warning p {
+  color: #fff;
+  font-size: var(--heading-font-size-m);
+  margin: 0;
 }

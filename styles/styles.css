@@ -90,6 +90,7 @@ body.appear {
 
 header {
   height: var(--header-height);
+  display: none;
 }
 
 header .header,

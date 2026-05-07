@@ -1,4 +1,6 @@
 {
   "type": "da",
-  "contentHostUrl": "https://content.da.live/jihuang-adobe/da-ema-copenhagen/"
+  "contentHostUrl": "https://content.da.live/jihuang-adobe/da-ema-copenhagen/",
+  "previewOrg": "jihuang-adobe",
+  "previewSite": "da-ema-copenhagen"
 }
